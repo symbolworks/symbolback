@@ -1,6 +1,6 @@
 # Symbolback
 
-An action-driven backend that exposes only the current context data and available actions to the middleware's processing instructions.
+An action-driven backend that exposes only the available actions and resulting context to the middleware's processing instructions.
 
 ## The idea
 
